@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">JAEYEONG. — Turning curiosity into creation.</title>
+  <desc id="desc">Forest green and ivory editorial banner with a lime orbital research diagram.</desc>
+  <rect width="1200" height="360" rx="20" fill="#203D2F"/>
+  <path d="M0 288H1200" stroke="#779684" stroke-opacity=".45"/>
+  <path d="M760 0V288" stroke="#779684" stroke-opacity=".25"/>
+  <g fill="none" stroke="#A0B8A3" stroke-opacity=".24" stroke-width="1">
+    <circle cx="980" cy="144" r="119"/>
+    <circle cx="980" cy="144" r="89"/>
+    <circle cx="980" cy="144" r="57"/>
+    <path d="M838 144H1122M980 14V274"/>
+    <ellipse cx="980" cy="144" rx="128" ry="50" transform="rotate(-40 980 144)"/>
+    <ellipse cx="980" cy="144" rx="128" ry="50" transform="rotate(40 980 144)"/>
+  </g>
+  <g fill="none" stroke="#C4DF83" stroke-width="2">
+    <path d="M861 144a119 119 0 0 1 119-119" stroke-linecap="round"/>
+    <path d="M1037 144a57 57 0 0 1-57 57" stroke-linecap="round"/>
+    <path d="M895 204L980 144L1066 84" stroke-opacity=".5"/>
+  </g>
+  <g fill="#C4DF83">
+    <circle cx="980" cy="144" r="10"/>
+    <circle cx="1066" cy="84" r="5"/>
+    <circle cx="895" cy="204" r="5"/>
+    <circle cx="980" cy="25" r="4"/>
+  </g>
+  <text x="65" y="68" fill="#C4DF83" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="3">INDEPENDENT BUILDER &amp; CREATOR</text>
+  <text x="60" y="171" fill="#F5F3EA" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" letter-spacing="-5">JAEYEONG<tspan fill="#C4DF83">.</tspan></text>
+  <text x="65" y="226" fill="#D9DECE" font-family="Arial, Helvetica, sans-serif" font-size="28">Turning curiosity into creation.</text>
+  <text x="65" y="331" fill="#F5F3EA" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">AI  /  ENGINEERING  /  DESIGN</text>
+  <text x="1135" y="331" fill="#C4DF83" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end">wodud2305</text>
+</svg>
